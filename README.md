@@ -1,8 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛍️ Multi-Vendor Marketplace
 
-## Getting Started
+متجر إلكتروني متعدد البائعين احترافي مبني بأحدث التقنيات
 
-First, run the development server:
+## 🚀 التقنيات المستخدمة
+
+- **Next.js 14** - إطار عمل React مع App Router
+- **TypeScript** - للحصول على كود آمن من الأخطاء
+- **TailwindCSS** - للتصميم السريع والمرن
+- **MongoDB & Mongoose** - قاعدة البيانات
+- **JWT & bcryptjs** - للمصادقة والأمان
+- **ESLint & Prettier** - لجودة الكود
+
+## 📦 المميزات المكتملة
+
+### ✅ المرحلة 1-2: التأسيس وقاعدة البيانات
+- ✅ مشروع Next.js 14 مع TypeScript و TailwindCSS
+- ✅ ESLint و Prettier
+- ✅ هيكل مجلدات منظم
+- ✅ دالة الاتصال بـ MongoDB
+
+### ✅ المرحلة 3-4: المستخدمين والبائعين
+- ✅ نموذج المستخدم والبائع
+- ✅ تسجيل المستخدمين وتسجيل الدخول
+- ✅ JWT Authentication
+- ✅ نظام البائعين
+
+### ✅ المرحلة 5-6: المنتجات والتصنيفات
+- ✅ CRUD للمنتجات
+- ✅ CRUD للتصنيفات
+- ✅ البحث والتصفية
+
+### ✅ المرحلة 7-8: السلة والطلبات
+- ✅ نظام السلة الكامل
+- ✅ نظام الطلبات
+- ✅ تحديث المخزون
+
+### ✅ المرحلة 9: الواجهات
+- ✅ الصفحة الرئيسية (Shein Style)
+- ✅ صفحات التسجيل والدخول
+- ✅ تصميم متجاوب
+
+## 🔧 التثبيت والإعداد
+
+### خطوات التشغيل
+
+1. **تثبيت الحزم**
+```bash
+npm install
+```
+
+2. **إعداد .env.local**
+```env
+MONGODB_URI=your-mongodb-connection-string
+JWT_SECRET=your-secret-key
+```
+
+3. **تشغيل المشروع**
 
 ```bash
 npm run dev
